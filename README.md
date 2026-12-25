@@ -1,5 +1,7 @@
 # Lakshya Beverages — FIZZUP Digital Marketing Campaign
 
+![Lakshya Beverages FIZZUP logo](assets/lakshya-beverages-fizzup-logo.svg)
+
 **PGDM 2026–28 | Adobe Digital Marketing Skill Development Project**
 
 A classroom campaign plan for a hypothetical carbonated soft-drink brand.
