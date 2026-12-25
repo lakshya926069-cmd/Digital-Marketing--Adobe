@@ -30,3 +30,14 @@ Reach, impressions, video views, link clicks, CTR, landing-page visits, engageme
 
 ---
 Prepared as an academic simulation.
+
+## Source code added
+- [Campaign landing page](website/index.html) — responsive brand microsite.
+- [Landing page styles](website/styles.css) — responsive visual design.
+- [Landing page JavaScript](website/script.js) — copy-hashtag interaction.
+- [Dashboard page](dashboard/index.html) — campaign KPI and chart layout.
+- [Dashboard styles](dashboard/dashboard.css) — responsive dashboard styling.
+- [Dashboard JavaScript](dashboard/dashboard.js) — renders illustrative budget and funnel charts.
+
+### Preview locally
+Open `website/index.html` or `dashboard/index.html` in a browser. No build tools or dependencies are required. The dashboard uses sample planning assumptions, not live advertising platform data.
